@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="kmr-Arab" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6eddf">
+  <meta name="description" content="ئەلبوم و وێنەیێن Ruken Staff ببینە.">
+  <title>Ruken Staff | ئەلبوم</title>
+  <link rel="stylesheet" href="../redesign.css">
+  <script src="../redesign.js" defer></script>
+</head>
+<body data-image-root="../images/">
+  <header class="rd-header rd-header--paper">
+    <a class="rd-brand" href="index.html">Ruken <span>Staff</span></a>
+    <button class="rd-menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="rd-navigation" aria-label="پێڕەوێ ڤەکە">
+      <span></span><span></span>
+    </button>
+    <nav class="rd-navigation" id="rd-navigation" aria-label="پێڕەوی سەرەکی">
+      <a href="invitation.html">داوەتنامە</a>
+      <a href="albums.html" aria-current="page">ئەلبوم</a>
+      <a href="call.html">تەلەفۆن</a>
+      <a href="contact.html">پەیوەندی</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="rd-page-intro" aria-labelledby="albums-title">
+      <div class="rd-section-inner">
+        <p class="rd-eyebrow rd-eyebrow--dark">ئارشیڤا وێنەیی</p>
+        <h1 class="rd-section-title" id="albums-title">بیرهاتن، <em>ب شێوەیێ وێنە.</em></h1>
+        <p class="rd-section-lede">ئەلبومەکێ ژێ بگرە و وێنەکان ببینە.</p>
+      </div>
+    </section>
+
+    <section class="rd-section rd-albums" data-albums aria-label="ئەلبومێن وێنەیی">
+      <div class="rd-section-inner">
+        <div class="rd-album-grid" data-album-grid></div>
+      </div>
+      <div class="rd-viewer" data-album-viewer role="dialog" aria-modal="true"
+           aria-label="ئەلبوما وێنەیان" aria-hidden="true" tabindex="-1" hidden>
+        <header class="rd-viewer-bar">
+          <div>
+            <p class="rd-viewer-kicker">ئارشیڤا وێنەیی</p>
+            <h2 data-viewer-title></h2>
+          </div>
+          <span class="rd-viewer-counter" data-viewer-counter aria-live="polite"></span>
+          <button class="rd-viewer-close" type="button" data-viewer-close aria-label="داخستن">×</button>
+        </header>
+        <div class="rd-viewer-stage" data-viewer-stage>
+          <img data-viewer-image alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="rd-viewer-controls">
+          <button type="button" data-viewer-previous aria-label="وێنەیا پێشوو">←</button>
+          <button type="button" data-viewer-next aria-label="وێنەیا پشتی">→</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rd-footer">
+    <a class="rd-brand" href="index.html">Ruken <span>Staff</span></a>
+    <span>وێنەگرتن و ماڵپەڕێن داوەتێ</span>
+  </footer>
+</body>
+</html>
